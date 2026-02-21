@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cmd.exe /c \"tasklist | findstr chrome.exe\")",
+      "Bash(cmd.exe /c \"reg query \"\"HKEY_LOCAL_MACHINE\\\\SOFTWARE\\\\Microsoft\\\\Windows\\\\CurrentVersion\\\\App Paths\\\\chrome.exe\"\" 2>&1\")",
+      "Bash(cmd.exe /c \"reg query \"\"HKEY_LOCAL_MACHINE\\\\SOFTWARE\\\\WOW6432Node\\\\Microsoft\\\\Windows\\\\CurrentVersion\\\\App Paths\\\\chrome.exe\"\" 2>&1 && reg query \"\"HKLM\\\\SOFTWARE\\\\Policies\\\\Google\\\\Chrome\"\" 2>&1\")",
+      "Bash(powershell -ExecutionPolicy Bypass -Command:*)"
+    ]
+  }
+}

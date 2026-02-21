@@ -1,0 +1,17 @@
+# Local config — contains real paths and names, never commit
+config.py
+
+# Excel data files — contain real user data, never commit
+*.xlsx
+*.xls
+~$*.xlsx
+~$*.xls
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+
+# ChromeDriver cache
+.wdm/
